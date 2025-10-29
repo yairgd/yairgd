@@ -45,6 +45,6 @@ I’m an **Embedded Software Engineer** and **System Architect** specializing in
 
 ## 🌐 Connect with Me
 - [**Blog**](https://yairgadelov.me/)  
-- [**CV**]([https://yairgadelov.me/cv/](https://yairgadelov.me/cv/yair_gadelov_cv.pdf)  
+- [**CV**](https://yairgadelov.me/cv/yair_gadelov_cv.pdf)
 - [**LinkedIn**](https://www.linkedin.com/in/yairgadelov/)  
 - [**Email**](mailto:contact@yairgadelov.me)
